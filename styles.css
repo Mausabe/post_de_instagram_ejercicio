@@ -1,0 +1,86 @@
+body {
+    background-color: rgb(21, 21, 21);
+    margin: 0px;
+}
+
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    width: 75%;
+    height: auto;
+    margin: 0px auto;
+    background-color: rgb(255, 255, 255); 
+}
+
+header {
+    width: 50%;
+    font-size: 25px;
+    padding: 10px;
+    margin: 0 auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 500;
+
+}
+
+.flex-container2 {
+    background-color: rgb(234, 234, 234);
+    display: flex;
+    flex-direction: column;
+    width: 75%;
+    height: auto;
+    margin: 0px auto;
+}
+
+.caja {
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: auto;
+    margin: 30px auto;
+    justify-content: space-evenly;
+    padding: 0px;
+}
+
+.titulo {
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    justify-content: space-between;
+}
+
+.text-left{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+    font-weight: bold;
+    font-size: 14px;
+    color: black;
+}
+
+.text-right {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+    font-size: 12px;
+    color: rgb(75, 75, 75);
+    align-content: center;
+}
+
+.explicacion {
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    font-size: 12px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+}
+
+.foto {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}
